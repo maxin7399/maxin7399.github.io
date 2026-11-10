@@ -50,9 +50,16 @@ export function Work({ t }: { t: Content }) {
             <div className="chips">
               {p.stack.map(s => <span key={s} className="chip mono">{s}</span>)}
             </div>
-            <a className="repo mono" href={p.repo} target="_blank" rel="noreferrer">
-              {t.work.repoLabel} →
-            </a>
+            <div className="links">
+              {p.demo && (
+                <a className="repo mono" href={p.demo} target="_blank" rel="noreferrer">
+                  {t.work.demoLabel} →
+                </a>
+              )}
+              <a className="repo mono" href={p.repo} target="_blank" rel="noreferrer">
+                {t.work.repoLabel} →
+              </a>
+            </div>
           </article>
         ))}
       </div>

@@ -12,7 +12,7 @@ export const en: Content = {
   },
   about: {
     title: 'About',
-    body: 'Systems Engineer focused on backend development with C#, ASP.NET Core and PostgreSQL, and on process automation with artificial intelligence. Since May 2026 I have been building and maintaining an application used by healthcare professionals, and I built a REST API with automated tests. I am looking for my first role as a junior backend developer.',
+    body: 'Systems Engineer focused on backend development with C#, ASP.NET Core and PostgreSQL, and on process automation with artificial intelligence. Since May 2026 I have been building and maintaining an application used by healthcare professionals, and I built a REST API with automated tests and a last-mile dispatch and routing web platform.',
     stats: [
       { value: '80 %', label: 'less time per rehabilitation plan (15 → 3 min)' },
       { value: 'In production', label: 'app used daily by healthcare professionals' },
@@ -23,10 +23,11 @@ export const en: Content = {
     title: 'Experience & projects',
     subtitle: 'Real problems, concrete technical decisions.',
     repoLabel: 'View repository',
+    demoLabel: 'View live demo',
     projects: [
       {
-        name: 'NeuroDocs',
-        tagline: 'Software developer (freelance)',
+        name: 'Clinical document automation with AI',
+        tagline: 'Desktop application · Software developer (freelance)',
         period: 'May 2026 – present',
         repo: 'https://github.com/maxin7399/NeuroDocs',
         stack: ['C#', '.NET 10', 'WPF', 'Gemini API'],
@@ -38,7 +39,7 @@ export const en: Content = {
         ],
       },
       {
-        name: 'FerreAPI',
+        name: 'Inventory and invoicing REST API',
         tagline: 'Software developer (freelance)',
         period: 'Jul 2026 – present',
         repo: 'https://github.com/maxin7399/FerreAPI',
@@ -47,6 +48,19 @@ export const en: Content = {
           'REST API with transactional invoicing, VAT calculation and inventory control.',
           'Optimistic concurrency that prevents overselling stock under simultaneous sales, verified with integration tests (Testcontainers).',
           'JWT authentication with role-based authorization and global error handling via ProblemDetails.',
+        ],
+      },
+      {
+        name: 'Last-mile dispatch and routing web platform',
+        tagline: 'Personal project',
+        period: 'Nov 2026',
+        repo: 'https://github.com/maxin7399/rutaflow',
+        demo: 'https://maxin7399.github.io/rutaflow/',
+        stack: ['Angular', 'TypeScript', 'ASP.NET Core', 'Leaflet', 'xUnit', 'GitHub Actions'],
+        points: [
+          'Assigns orders across a fleet within each vehicle’s capacity and computes every route with a custom heuristic (angular sweep, nearest neighbour and 2-opt), drawn along streets on a map.',
+          'Shipment lifecycle with state rules, retry re-planning by trips and an animated simulation of the working day.',
+          'Public no-signup demo: per-visitor isolated data, usage limits, automated tests and continuous integration.',
         ],
       },
     ],
@@ -61,6 +75,7 @@ export const en: Content = {
     groups: [
       { name: 'Languages', items: ['C#', 'Python', 'SQL', 'JavaScript / TypeScript (basic)'] },
       { name: 'Backend', items: ['ASP.NET Core', 'EF Core', 'PostgreSQL', 'REST APIs', 'FastAPI'] },
+      { name: 'Frontend', items: ['Angular (basic)', 'React (basic)', 'Leaflet / OpenStreetMap'] },
       { name: 'Testing', items: ['xUnit', 'Testcontainers'] },
       { name: 'AI', items: ['LLM integration via API (Gemini)', 'Prompt design'] },
       { name: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Visual Studio'] },
@@ -79,7 +94,7 @@ export const en: Content = {
   },
   contact: {
     title: "Let's talk",
-    body: "I'm looking for my first role as a junior backend developer. If my profile fits your team, drop me a line.",
+    body: 'If my profile fits your team, drop me a line.',
     location: 'Barranquilla, Colombia · remote or relocation',
     emailCta: 'Email me',
   },

@@ -123,7 +123,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 .project { display: flex; flex-direction: column; gap: 14px; }
 .project:hover { transform: translateY(-3px); }
 .project header { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
-.project h3 { font-size: 1.4rem; }
+.project h3 { font-size: 1.2rem; line-height: 1.25; }
+.projects > .project:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .project header p { margin: 4px 0 0; font-size: 0.92rem; }
 .metric { margin: 0; padding: 10px 14px; border-radius: 10px; background: rgba(74, 222, 128, 0.08); border: 1px solid rgba(74, 222, 128, 0.25); }
 .metric strong { color: var(--ok); font-family: var(--font-mono); }
@@ -131,7 +132,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 .project ul { margin: 0; padding-left: 18px; color: #c4cbd8; font-size: 0.95rem; }
 .project li { margin-bottom: 6px; }
 .project li::marker { color: var(--accent); }
-.repo { margin-top: auto; font-size: 0.88rem; }
+.links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.repo { font-size: 0.88rem; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {

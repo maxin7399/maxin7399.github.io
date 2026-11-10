@@ -5,6 +5,7 @@ export interface Project {
   tagline: string
   period: string
   repo: string
+  demo?: string
   stack: string[]
   metric?: { value: string; label: string }
   points: string[]
@@ -21,7 +22,7 @@ export interface Content {
     ctaCv: string
   }
   about: { title: string; body: string; stats: { value: string; label: string }[] }
-  work: { title: string; subtitle: string; repoLabel: string; projects: Project[]; otherTitle: string; other: { role: string; period: string; desc: string }[] }
+  work: { title: string; subtitle: string; repoLabel: string; demoLabel: string; projects: Project[]; otherTitle: string; other: { role: string; period: string; desc: string }[] }
   skills: { title: string; groups: { name: string; items: string[] }[] }
   education: { title: string; items: { title: string; place: string; meta: string }[] }
   contact: { title: string; body: string; location: string; emailCta: string }
